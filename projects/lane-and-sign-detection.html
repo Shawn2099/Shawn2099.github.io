@@ -111,13 +111,13 @@
         <p class="kind">Autonomous vehicles · Team Equinox</p>
         <h1>Lane and road sign detection</h1>
         <p class="lead">The perception work that let Team Equinox&#x27;s buggy see lanes and road signs. With Thampu Varghese Jacob, I tuned the Ultra Fast Lane Detection (UFLD) model for the roads the buggy runs on.</p>
-        <dl class="facts"><div><dt>Role</dt><dd>Tuned the lane detection model</dd></div><div><dt>Team</dt><dd>Team Equinox, with Thampu Varghese Jacob and Shahazad Abdulla</dd></div><div><dt>When</dt><dd>2025</dd></div><div><dt>Status</dt><dd>Running on the aBaja buggy</dd></div></dl>
+        <dl class="facts"><div><dt>Role</dt><dd>Tuned the lane model, built sign detection</dd></div><div><dt>Team</dt><dd>Team Equinox, with Thampu Varghese Jacob and Shahazad Abdulla</dd></div><div><dt>When</dt><dd>2025</dd></div><div><dt>Status</dt><dd>Running on the aBaja buggy</dd></div></dl>
       </div>
     </header>
     <div class="case-body">
       <div class="wrap">
       <div class="blk rv"><h2>The problem</h2><div><p>aBaja&#x27;s Level 2 events, such as lane keep assist, need the buggy to find lanes reliably, including mixed cases with one continuous and one dashed line. Pre-trained models are built on roads outside India.</p></div></div>
-      <div class="blk rv"><h2>What I built</h2><div><ul><li>With Thampu Varghese Jacob, I worked through the original UFLD codebase and tuned and fine-tuned it for our environment.</li><li>The detected lane points give the centre line the buggy follows, and OpenCV draws the lanes and centre line on the camera feed for debugging.</li><li>Road sign detection with YOLOv8, trained on images of Indian roads.</li><li>Team captain Shahazad Abdulla packaged the pipeline as ROS2 nodes for the buggy&#x27;s software stack.</li></ul></div></div>
+      <div class="blk rv"><h2>What I built</h2><div><ul><li>With Thampu Varghese Jacob, I worked through the original UFLD codebase and tuned and fine-tuned it for our environment.</li><li>The detected lane points give the centre line the buggy follows, and OpenCV draws the lanes and centre line on the camera feed for debugging.</li><li>On my own, I built road sign detection with YOLOv8 for the team, trained on a custom dataset of Indian roads that we collected.</li><li>Team captain Shahazad Abdulla packaged the pipeline as ROS2 nodes for the buggy&#x27;s software stack.</li></ul></div></div>
       <div class="blk rv"><h2>Result</h2><div><p>Robust lane detection on continuous and mixed lanes, running live on the buggy, which finished 7th in India at aBaja 2025.</p></div></div>
       <div class="blk rv"><h2>Tools</h2><div><p>Python · UFLD · YOLOv8 · OpenCV · ROS2</p></div></div>
       <div class="blk rv"><h2>Related</h2><div><ul><li><a href="abaja-autonomous-buggy.html">aBaja autonomous buggy</a></li><li><a href="autonomy-stack.html">Autonomy stack, from CARLA to ROS2</a></li></ul></div></div>
