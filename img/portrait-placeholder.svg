@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480" role="img" aria-label="Portrait placeholder">
+  <!-- Replace with img/portrait.png: a cut-out (transparent background) photo, chest up, about 800x960 px. -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A2D33"/>
+      <stop offset="1" stop-color="#0E1116"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="150" r="88" fill="url(#g)"/>
+  <path d="M200 246c-96 0-170 52-186 140-4 24-6 58-6 94h384c0-36-2-70-6-94-16-88-90-140-186-140z" fill="url(#g)"/>
+  <path d="M168 238h64v34c0 18-14 30-32 30s-32-12-32-30z" fill="#2A2D33"/>
+</svg>
