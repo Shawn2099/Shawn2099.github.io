@@ -343,6 +343,10 @@ h1, h2, h3, .foot .big { text-wrap: balance; }
 .case-metric b { font-size: clamp(3rem, 7vw, 5rem); font-weight: 700; letter-spacing: -0.04em; line-height: .9; font-variant-numeric: tabular-nums; }
 .case-metric b::after { content: ""; display: inline-block; inline-size: .14em; block-size: .14em; margin-left: .06em; background: var(--lime); }
 .case-metric span { color: var(--muted); max-width: 22ch; line-height: 1.35; }
+.case-figs { display: grid; grid-template-columns: 1.6fr 1fr; gap: 1rem; align-items: end; margin-bottom: clamp(2rem, 4vw, 3rem); }
+.case-figs img { width: 100%; height: auto; border-radius: var(--radius); display: block; background: var(--surface); }
+.case-figs figcaption { margin-top: .5rem; font-size: .9rem; color: var(--muted); }
+@media (max-width: 760px) { .case-figs { grid-template-columns: 1fr; } }
 .case-body { padding-bottom: clamp(2rem, 6vh, 4rem); }
 .blk { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr); gap: clamp(.8rem, 4vw, 4rem); padding-block: clamp(1.6rem, 3.5vw, 2.4rem); border-top: 1px solid var(--border); }
 .blk h2 { font-size: clamp(1.3rem, 2vw, 1.65rem); font-weight: 600; letter-spacing: -0.015em; line-height: 1.2; }
