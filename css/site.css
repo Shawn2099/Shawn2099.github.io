@@ -543,5 +543,6 @@ html { overflow-x: clip; }
 /* Journey photos (About), Dec 2026 */
 .journey-figs { display: grid; grid-template-columns: 1fr 1.4fr; gap: .75rem; align-items: start; margin-top: 1rem; max-width: 560px; }
 .journey-figs img { width: 100%; height: auto; border-radius: var(--radius); display: block; background: var(--surface); }
+.journey-figs.even { grid-template-columns: 1fr 1fr; }
 .journey-figs figcaption { margin-top: .4rem; font-size: .85rem; color: var(--muted); }
 @media (max-width: 560px) { .journey-figs figcaption { font-size: .8rem; } }
