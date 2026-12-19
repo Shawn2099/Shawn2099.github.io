@@ -1,6 +1,6 @@
 # Shawn A Chirappuram
 
-> Shawn A Chirappuram (also Shawn Anish Chirappuram) is an engineer from Kerala, India, building AI agents and automation for businesses. Co-led an autonomous electric buggy to All India Rank 7 at aBaja 2025. Co-founder of Innovizta Technologies, a DPIIT (Startup India) and KSUM (Kerala Startup Mission) recognised startup (Aug 2025, 21 clients). MTech in Robotics and Automation (due 2027). BTech in Computer Science, Saintgits College of Engineering (2021-2025).
+> Shawn A Chirappuram (also Shawn Anish Chirappuram) is an engineer from Kerala, India, building AI for small businesses and prototypes for first-time founders. Working with small businesses since 2018, starting with PC repair and maintenance. Co-led an autonomous electric buggy to All India Rank 7 at aBaja 2025. Co-founder of Innovizta Technologies, a DPIIT (Startup India) and KSUM (Kerala Startup Mission) recognised startup (Aug 2025, 21 clients). MTech in Robotics and Automation (due 2027). BTech in Computer Science, Saintgits College of Engineering (2021-2025).
 
 ## Pages
 - [Home](https://shawn2099.github.io/): what he built, what he won, experience, volunteering, current work
