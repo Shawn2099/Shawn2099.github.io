@@ -89,11 +89,14 @@
   <div class="wrap">
     <a class="brand" href="../" rel="home">Shawn A Chirappuram</a>
     <nav class="nav" aria-label="Main">
-      <a href="../projects/" aria-current="page">Projects</a>
-      <a href="../achievements.html" class="hide-sm">Achievements</a>
-      <a href="../experience.html" class="hide-sm">Experience</a>
-      <a href="../about.html">About</a>
-      <a href="#contact" class="hide-sm">Contact</a>
+      <div class="links" id="navlinks">
+        <a href="../projects/" aria-current="page">Projects</a>
+        <a href="../achievements.html" class="hide-sm">Achievements</a>
+        <a href="../experience.html" class="hide-sm">Experience</a>
+        <a href="../about.html">About</a>
+        <a href="#contact" class="hide-sm">Contact</a>
+      </div>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="navlinks"><span class="bars" aria-hidden="true"></span>Menu</button>
       <button class="theme" type="button" aria-label="Dark mode" aria-pressed="false">
         <svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
         <svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -120,9 +123,10 @@
       <div class="blk rv"><h2>The problem</h2><div><p>I needed an absolute encoder, and the ready-made ones were hard to find and cost too much.</p></div></div>
       <div class="blk rv"><h2>What I built</h2><div><ul><li>A disc designed in Fusion 360, with 5 concentric rings split into 32 gray-coded segments.</li><li>An arm with infrared emitters on one side and receivers on the other, with covered sides to cut noise.</li><li>A 5-bit output: 32 distinct positions, enough for the job.</li></ul></div></div>
       <div class="blk rv"><h2>Result</h2><div><p>A working absolute encoder for under 5% of the price of a ready-made one.</p></div></div>
-      <div class="blk rv"><h2>Tools</h2><div><p>Fusion 360 · Infrared sensors · Gray code</p></div></div>
-      <div class="blk rv"><h2>Related</h2><div><ul><li><a href="drive-by-wire-steering.html">Drive-by-wire steering</a></li></ul></div></div>
-        <nav class="pager" aria-label="More projects"><a class="prev" href="ebaja-braking.html"><span class="label">Previous</span><strong>eBaja braking subsystem</strong></a><a class="next" href="adhd-focus-timer.html"><span class="label">Next</span><strong>Weighted elephant focus timer</strong></a></nav>
+      <div class="blk rv"><h2>Tools</h2><div><p class="tools"><span>Fusion 360</span> · <span>Infrared sensors</span> · <span>Gray code</span></p></div></div>
+      <div class="blk rv"><h2>Related</h2><div><ul class="rel"><li><a href="drive-by-wire-steering.html"><span>Drive-by-wire steering</span><svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li></ul></div></div>
+        <nav class="pager" aria-label="More projects"><a class="prev" href="ebaja-braking.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span class="label">Previous project</span><strong>eBaja braking subsystem</strong></a><a class="next" href="adhd-focus-timer.html"><span class="label">Next project</span><strong>Weighted elephant focus timer</strong><svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></nav>
+      <p class="onward"><a class="pill" href="./">All projects <svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
       </div>
     </div>
   </article>
@@ -135,9 +139,9 @@
     <p class="aside rv">Students and teachers are welcome too. Ask me about aBaja, FabLab projects or judging.</p>
     <div class="links rv">
       <a class="pill primary" href="mailto:shawnachirappuram@gmail.com">Email me</a>
-      <a class="pill" href="https://github.com/Shawn2099">GitHub</a>
-      <a class="pill" href="https://www.linkedin.com/in/shawnanish">LinkedIn</a>
-      <a class="pill" href="https://www.instagram.com/clueless.engineer">Instagram</a>
+      <a class="pill" href="https://github.com/Shawn2099">GitHub <svg class="ext" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <a class="pill" href="https://www.linkedin.com/in/shawnanish">LinkedIn <svg class="ext" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <a class="pill" href="https://www.instagram.com/clueless.engineer">Instagram <svg class="ext" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
     </div>
     <div class="fine">
       <span>© <span id="yr">2026</span> Shawn A Chirappuram</span>

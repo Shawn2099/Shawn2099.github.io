@@ -17,6 +17,21 @@
     try { localStorage.setItem('theme', next); } catch (e) {}
   });
 
+  // phone menu: a disclosure button that shows all five pages
+  var nav = document.querySelector('.nav');
+  var menu = document.querySelector('.menu-btn');
+  function setMenu(open) {
+    if (!nav || !menu) return;
+    nav.classList.toggle('open', open);
+    menu.setAttribute('aria-expanded', String(open));
+  }
+  if (menu) {
+    menu.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
+    nav.querySelectorAll('.links a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menu.focus(); } });
+    document.addEventListener('click', function (e) { if (nav.classList.contains('open') && !nav.contains(e.target)) setMenu(false); });
+  }
+
   // header hairline once the page scrolls
   var top = document.querySelector('.top');
   var onScroll = function () { if (top) top.classList.toggle('scrolled', window.scrollY > 8); };
