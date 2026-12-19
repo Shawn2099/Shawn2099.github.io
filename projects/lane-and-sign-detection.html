@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lane and road sign detection: a project by Shawn A Chirappuram</title>
-<meta name="description" content="Lane detection and road sign detection, trained on images from Indian roads.">
+<meta name="description" content="Perception for the aBaja buggy: a tuned UFLD lane model for Indian roads, plus YOLOv8 sign detection.">
 <meta name="author" content="Shawn A Chirappuram">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://shawn2099.github.io/projects/lane-and-sign-detection.html">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Shawn A Chirappuram">
 <meta property="og:title" content="Lane and road sign detection: a project by Shawn A Chirappuram">
-<meta property="og:description" content="Lane detection and road sign detection, trained on images from Indian roads.">
+<meta property="og:description" content="Perception for the aBaja buggy: a tuned UFLD lane model for Indian roads, plus YOLOv8 sign detection.">
 <meta property="og:url" content="https://shawn2099.github.io/projects/lane-and-sign-detection.html">
 <meta property="og:image" content="https://shawn2099.github.io/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Lane and road sign detection: a project by Shawn A Chirappuram">
-<meta name="twitter:description" content="Lane detection and road sign detection, trained on images from Indian roads.">
+<meta name="twitter:description" content="Perception for the aBaja buggy: a tuned UFLD lane model for Indian roads, plus YOLOv8 sign detection.">
 <meta name="twitter:image" content="https://shawn2099.github.io/img/og.png">
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../img/favicon-48.png" type="image/png" sizes="48x48">
@@ -42,7 +42,7 @@
       "@id": "https://shawn2099.github.io/projects/lane-and-sign-detection.html",
       "url": "https://shawn2099.github.io/projects/lane-and-sign-detection.html",
       "name": "Lane and road sign detection",
-      "description": "Lane detection and road sign detection, trained on images from Indian roads.",
+      "description": "Perception for the aBaja buggy: a tuned UFLD lane model for Indian roads, plus YOLOv8 sign detection.",
       "inLanguage": "en-IN",
       "author": {
         "@id": "https://shawn2099.github.io/#shawn"
@@ -108,18 +108,19 @@
     <header class="case-hero">
       <div class="wrap">
         <a class="crumb" href="./"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> All projects</a>
-        <p class="kind">AI · Computer vision</p>
+        <p class="kind">Autonomous vehicles · Team Equinox</p>
         <h1>Lane and road sign detection</h1>
-        <p class="lead">A perception model for Indian roads: Ultra Fast Lane Detection (UFLD) for lanes and YOLOv8 for road signs, trained on a dataset I built from Indian roads.</p>
-        <dl class="facts"><div><dt>Role</dt><dd>Built the model</dd></div><div><dt>Team</dt><dd>Personal project</dd></div><div><dt>When</dt><dd>2025</dd></div><div><dt>Status</dt><dd>Completed</dd></div></dl>
+        <p class="lead">The perception work that let Team Equinox&#x27;s buggy see lanes and road signs. With Thampu Varghese Jacob, I tuned the Ultra Fast Lane Detection (UFLD) model for the roads the buggy runs on.</p>
+        <dl class="facts"><div><dt>Role</dt><dd>Tuned the lane detection model</dd></div><div><dt>Team</dt><dd>Team Equinox, with Thampu Varghese Jacob and Shahazad Abdulla</dd></div><div><dt>When</dt><dd>2025</dd></div><div><dt>Status</dt><dd>Running on the aBaja buggy</dd></div></dl>
       </div>
     </header>
     <div class="case-body">
       <div class="wrap">
-      <div class="blk rv"><h2>The problem</h2><div><p>Most public driving datasets come from roads outside India, where lanes, signs and roadsides look different.</p></div></div>
-      <div class="blk rv"><h2>What I built</h2><div><ul><li>A dataset of images from Indian roads and roadsides.</li><li>Lane detection with UFLD.</li><li>Road sign detection with YOLOv8.</li></ul></div></div>
-      <div class="blk rv"><h2>Result</h2><div><p>A working lane and road sign detection model for Indian roads.</p></div></div>
-      <div class="blk rv"><h2>Tools</h2><div><p>Python · UFLD · YOLOv8</p></div></div>
+      <div class="blk rv"><h2>The problem</h2><div><p>aBaja&#x27;s Level 2 events, such as lane keep assist, need the buggy to find lanes reliably, including mixed cases with one continuous and one dashed line. Pre-trained models are built on roads outside India.</p></div></div>
+      <div class="blk rv"><h2>What I built</h2><div><ul><li>With Thampu Varghese Jacob, I worked through the original UFLD codebase and tuned and fine-tuned it for our environment.</li><li>The detected lane points give the centre line the buggy follows, and OpenCV draws the lanes and centre line on the camera feed for debugging.</li><li>Road sign detection with YOLOv8, trained on images of Indian roads.</li><li>Team captain Shahazad Abdulla packaged the pipeline as ROS2 nodes for the buggy&#x27;s software stack.</li></ul></div></div>
+      <div class="blk rv"><h2>Result</h2><div><p>Robust lane detection on continuous and mixed lanes, running live on the buggy, which finished 7th in India at aBaja 2025.</p></div></div>
+      <div class="blk rv"><h2>Tools</h2><div><p>Python · UFLD · YOLOv8 · OpenCV · ROS2</p></div></div>
+      <div class="blk rv"><h2>Related</h2><div><ul><li><a href="abaja-autonomous-buggy.html">aBaja autonomous buggy</a></li><li><a href="autonomy-stack.html">Autonomy stack, from CARLA to ROS2</a></li></ul></div></div>
         <nav class="pager" aria-label="More projects"><a class="prev" href="thinktocad.html"><span class="label">Previous</span><strong>ThinkToCad</strong></a><a class="next" href="abaja-autonomous-buggy.html"><span class="label">Next</span><strong>aBaja autonomous buggy</strong></a></nav>
       </div>
     </div>
