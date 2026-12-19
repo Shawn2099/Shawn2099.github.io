@@ -546,3 +546,4 @@ html { overflow-x: clip; }
 .journey-figs.even { grid-template-columns: 1fr 1fr; }
 .journey-figs figcaption { margin-top: .4rem; font-size: .85rem; color: var(--muted); }
 @media (max-width: 560px) { .journey-figs figcaption { font-size: .8rem; } }
+.journey-figs.one { grid-template-columns: minmax(0, 340px); }
