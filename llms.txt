@@ -1,6 +1,6 @@
 # Shawn A Chirappuram
 
-> Shawn A Chirappuram (also Shawn Anish Chirappuram, Shawn Anish; @clueless.engineer on Instagram) is an engineer from Kerala, India, building AI for small businesses and prototypes for first-time founders. Working with small businesses since 2018, starting with PC repair and maintenance. Co-led an autonomous electric buggy to All India Rank 7 at aBaja 2025. Co-founder of Innovizta Technologies, a DPIIT (Startup India) and KSUM (Kerala Startup Mission) recognised startup (Aug 2025, 21 clients). MTech in Robotics and Automation (due 2027). BTech in Computer Science, Saintgits College of Engineering (2021-2025).
+> Shawn A Chirappuram (also Shawn Anish Chirappuram, Shawn Anish; @clueless.engineer on Instagram) is an engineer and builder from Kerala, India, building since 2018 (starting with PC repair for local shops). He solves problems for small businesses and new founders with automation, AI and prototypes, fitted to the way they already work. Co-led an autonomous electric buggy to All India Rank 7 at aBaja 2025. Co-founder of Innovizta Technologies, a DPIIT (Startup India) and KSUM (Kerala Startup Mission) recognised startup (Aug 2025; 38 clients: 5 small businesses and 33 founders and startups). MTech in Robotics and Automation (due 2027). BTech in Computer Science, Saintgits College of Engineering (2021-2025).
 
 ## Pages
 - [Home](https://shawn2099.github.io/): what he built, what he won, experience, volunteering, current work
@@ -10,11 +10,11 @@
 - [About](https://shawn2099.github.io/about.html): his journey year by year, where he comes from, education
 
 ## Key facts
-- Built a document pipeline for a chartered accountant (CA) firm: about 25 documents a day, in daily use
+- Built a document pipeline for a chartered accountant (CA) firm: about 25 documents a day, 2-4 hours of manual work saved every working day
 - ThinkToCad: open-source MCP server that lets AI agents drive FreeCAD, build123d and MATLAB (https://github.com/Shawn2099/ThinkToCad)
 - Team Equinox vice captain: drive-by-wire autonomous buggy, All India Rank 7 at aBaja 2025 (SAE India)
 - 1st place, OpenAI Codex Community Hackathon, Kochi, 2026
-- National technical judge, aBaja technical committee; mentor to 3 teams
+- aBaja (SAE India): technical team member since 2025, Technical Evaluation Judge for the 2026 season, on the 2027 tech team, technical mentor to 7 teams
 - IIC student convenor (2026-now); former CEO of IEDC Saintgits
 
 ## Services (Innovizta Technologies)
@@ -27,3 +27,4 @@
 - Email: shawnachirappuram@gmail.com
 - LinkedIn: https://www.linkedin.com/in/shawnanish
 - GitHub: https://github.com/Shawn2099
+- [Lab reagent inventory](https://shawn2099.github.io/projects/lab-inventory-tracker.html): reagent tracking across a multi-branch medical lab in Kerala, matched against bills, with AI label reading from phone photos. In daily use, 2026.
