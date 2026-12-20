@@ -13,33 +13,26 @@
 
 :root {
   --mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
-  --bg: #F7F7F4;
-  --surface: #FFFFFF;
-  --ink: #0E1116;
-  --muted: #585C64;
-  --border: #E4E4DF;
+  /* light-dark(light, dark): follows color-scheme, so the system setting works without JS */
+  --bg: light-dark(#F7F7F4, #111214);
+  --surface: light-dark(#FFFFFF, #1A1B1E);
+  --ink: light-dark(#0E1116, #EDEDE9);
+  --muted: light-dark(#585C64, #CBCED3);
+  --border: light-dark(#E4E4DF, #33353A);
   --lime: #D4F24A;
-  --lime-ink: #3F5700;
-  --panel: #111214;          /* the one dark panel */
+  --lime-ink: light-dark(#3F5700, #D4F24A);
+  --panel: light-dark(#111214, #050607);          /* the one dark panel */
   --panel-ink: #EDEDE9;
   --panel-muted: #CBCED3;
-  --panel-border: #2A2B2F;
+  --panel-border: light-dark(#2A2B2F, #3A3C42);
   --wrap: 1180px;
   --pad: clamp(1.25rem, 4vw, 3rem);
   --radius: 22px;
-  color-scheme: light;
+  color-scheme: light dark;
 }
-:root[data-theme="dark"] {
-  --bg: #111214;
-  --surface: #1A1B1E;
-  --ink: #EDEDE9;
-  --muted: #CBCED3;
-  --border: #2A2B2F;
-  --lime-ink: #D4F24A;
-  --panel: #050607;
-  --panel-border: #2E3036;
-  color-scheme: dark;
-}
+/* the theme toggle pins a scheme through <meta name="color-scheme"> (see js/site.js) */
+:root:has(> head > meta[name="color-scheme"][content="light"]) { color-scheme: light; }
+:root:has(> head > meta[name="color-scheme"][content="dark"]) { color-scheme: dark; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 84px; }
@@ -86,8 +79,12 @@ ul, ol { padding: 0; list-style: none; }
 }
 .theme:active { transform: scale(.94); }
 .theme .sun { display: none; }
-:root[data-theme="dark"] .theme .sun { display: block; }
-:root[data-theme="dark"] .theme .moon { display: none; }
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme .sun { display: block; }
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme .moon { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme .sun { display: block; }
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme .moon { display: none; }
+}
 @media (max-width: 640px) {
   .nav .hide-sm { display: none; }
 }
@@ -421,7 +418,6 @@ h1, h2, h3, .foot .big { text-wrap: balance; }
    are underlined; whole rows/cards carry a visible arrow on every size.
    ===================================================================== */
 html { overflow-x: clip; }
-:root[data-theme="dark"] { --border: #33353A; --panel-border: #3A3C42; }
 
 /* header: brand + menu, all 5 pages reachable on phones */
 .top { position: sticky; }

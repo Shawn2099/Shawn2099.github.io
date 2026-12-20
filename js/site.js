@@ -2,20 +2,32 @@
   var root = document.documentElement;
   root.classList.add('ready');
 
-  // theme toggle
+  // theme toggle: follows the system until the visitor picks the opposite;
+  // picking the system's scheme again clears the override
   var btn = document.querySelector('.theme');
+  var scheme = document.querySelector('meta[name="color-scheme"]');
   var metas = document.querySelectorAll('meta[name="theme-color"]');
-  function applyTheme(t) {
-    root.dataset.theme = t;
+  var sysDark = matchMedia('(prefers-color-scheme: dark)');
+  function system() { return sysDark.matches ? 'dark' : 'light'; }
+  function shown() { var c = scheme ? scheme.content : 'light dark'; return c === 'light' || c === 'dark' ? c : system(); }
+  function sync() {
+    var t = shown(), pinned = scheme && scheme.content !== 'light dark';
     if (btn) btn.setAttribute('aria-pressed', String(t === 'dark'));
-    metas.forEach(function (m) { m.setAttribute('content', t === 'dark' ? '#111214' : '#F7F7F4'); });
+    metas.forEach(function (m, i) { m.setAttribute('content', pinned ? (t === 'dark' ? '#111214' : '#F7F7F4') : (i ? '#111214' : '#F7F7F4')); });
   }
-  applyTheme(root.dataset.theme || 'light');
+  function setScheme(stored) {
+    if (scheme) scheme.content = stored || 'light dark';
+    sync();
+  }
   if (btn) btn.addEventListener('click', function () {
-    var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
-    applyTheme(next);
-    try { localStorage.setItem('theme', next); } catch (e) {}
+    var next = shown() === 'dark' ? 'light' : 'dark';
+    var store = next === system() ? null : next;
+    setScheme(store);
+    try { store ? localStorage.setItem('theme', store) : localStorage.removeItem('theme'); } catch (e) {}
   });
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') setScheme(e.newValue); });
+  sysDark.addEventListener('change', sync);
+  sync();
 
   // phone menu: a disclosure button that shows all five pages
   var nav = document.querySelector('.nav');
