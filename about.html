@@ -43,25 +43,92 @@
       "url": "https://shawn2099.github.io/about.html",
       "name": "About Shawn A Chirappuram",
       "inLanguage": "en-IN",
-      "mainEntity": { "@id": "https://shawn2099.github.io/#shawn" }
+      "mainEntity": {
+        "@id": "https://shawn2099.github.io/#shawn"
+      }
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://shawn2099.github.io/" },
-        { "@type": "ListItem", "position": 2, "name": "About", "item": "https://shawn2099.github.io/about.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shawn2099.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About",
+          "item": "https://shawn2099.github.io/about.html"
+        }
       ]
     },
     {
       "@type": "Person",
       "@id": "https://shawn2099.github.io/#shawn",
       "name": "Shawn A Chirappuram",
-      "alternateName": "Shawn Anish Chirappuram",
+      "alternateName": [
+        "Shawn Anish Chirappuram",
+        "Shawn Anish",
+        "Shawn Chirappuram",
+        "Shawn A. Chirappuram",
+        "clueless.engineer"
+      ],
       "url": "https://shawn2099.github.io/",
-      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Saintgits College of Engineering" },
-      "worksFor": { "@type": "Organization", "name": "Innovizta Technologies" },
-      "email": "mailto:shawnachirappuram@gmail.com",
-      "sameAs": ["https://github.com/Shawn2099", "https://www.linkedin.com/in/shawnanish", "https://www.instagram.com/clueless.engineer"]
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Saintgits College of Engineering"
+      },
+      "worksFor": {
+        "@id": "https://shawn2099.github.io/#innovizta"
+      },
+      "email": "shawnachirappuram@gmail.com",
+      "sameAs": [
+        "https://github.com/Shawn2099",
+        "https://www.linkedin.com/in/shawnanish",
+        "https://www.instagram.com/clueless.engineer"
+      ],
+      "telephone": "+919656996744"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://shawn2099.github.io/#innovizta",
+      "name": "Innovizta Technologies",
+      "alternateName": "Innovizta",
+      "url": "https://shawn2099.github.io/services.html",
+      "foundingDate": "2025-08",
+      "founder": {
+        "@id": "https://shawn2099.github.io/#shawn"
+      },
+      "description": "Kerala startup recognised by DPIIT (Startup India) and Kerala Startup Mission. Builds AI automation for small businesses and prototypes and MVPs for first-time founders.",
+      "email": "shawnachirappuram@gmail.com",
+      "telephone": "+919656996744",
+      "areaServed": [
+        {
+          "@type": "State",
+          "name": "Kerala"
+        },
+        {
+          "@type": "Country",
+          "name": "India"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "Kerala",
+        "addressCountry": "IN"
+      },
+      "knowsAbout": [
+        "AI automation",
+        "Document automation",
+        "Workflow automation",
+        "Prototyping",
+        "CAD design",
+        "PCB design",
+        "3D printing",
+        "Embedded programming"
+      ]
     }
   ]
 }
@@ -75,6 +142,7 @@
     <a class="brand" href="./" rel="home">Shawn A Chirappuram</a>
     <nav class="nav" aria-label="Main">
       <div class="links" id="navlinks">
+        <a href="services.html">Work with me</a>
         <a href="projects/">Projects</a>
         <a href="achievements.html" class="hide-sm">Achievements</a>
         <a href="experience.html" class="hide-sm">Experience</a>
@@ -107,8 +175,8 @@
       </figure>
       <div class="rv">
         <h2 id="from-h" class="h2">What I'm building now</h2>
-        <p><strong>AI for small businesses.</strong> Before I write any code, I study how the business actually runs: its niche practices, its rules, the work that eats its hours. Then I build AI into that workflow, so the team gets more done at a cost a small business can carry. A chartered accountant firm that retyped invoices by hand now runs on a <a href="projects/ca-document-pipeline.html">document pipeline</a> I built: about 25 documents a day, up to 100 hours of retyping saved a month.</p>
-        <p><strong>Prototypes for first-time founders.</strong> Most of our R&amp;D clients are student startups and entrepreneurs without an engineering background, who need their first MVP or prototype. We do the CAD, PCB design, 3D printing and programming at a reasonable cost, so they can launch, pitch or compete.</p>
+        <p><strong><a href="ai-for-small-business.html">AI for small businesses.</a></strong> Before I write any code, I study how the business actually runs: its niche practices, its rules, the work that eats its hours. Then I build AI into that workflow, so the team gets more done at a cost a small business can carry. A chartered accountant firm that retyped invoices by hand now runs on a <a href="projects/ca-document-pipeline.html">document pipeline</a> I built: about 25 documents a day, up to 100 hours of retyping saved a month.</p>
+        <p><strong><a href="prototypes-for-founders.html">Prototypes for first-time founders.</a></strong> Most of our R&amp;D clients are student startups and entrepreneurs without an engineering background, who need their first MVP or prototype. We do the CAD, PCB design, 3D printing and programming at a reasonable cost, so they can launch, pitch or compete. <a href="services.html">See how we work together</a>.</p>
         <p>I co-founded Innovizta Technologies in August 2025 to do this work, with two friends. It is recognised by DPIIT (Startup India) and Kerala Startup Mission (KSUM), and we have delivered for 21 clients. I turned down a probationary officer offer from South Indian Bank to build it, and I run it alongside an MTech in Robotics and Automation.</p>
       </div>
     </div>
@@ -191,16 +259,18 @@
 
 <footer class="foot" id="contact">
   <div class="wrap">
-    <p class="big rv">Have a prototype to build or a process to automate? Let's talk.</p>
-    <p class="aside rv">Students and teachers are welcome too. Ask me about aBaja, FabLab projects or judging.</p>
+    <p class="big rv">Have a process to automate or a prototype to build? Let's talk.</p>
+    <p class="aside rv">Start with a free 30-minute consultation. Call or WhatsApp <span class="nowrap">+91 96569 96744</span>. Students and teachers are welcome too.</p>
     <div class="links rv">
-      <a class="pill primary" href="mailto:shawnachirappuram@gmail.com">Email me</a>
-      <a class="pill" href="https://github.com/Shawn2099">GitHub <svg class="ext" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <a class="pill primary" href="https://wa.me/919656996744?text=Hi%20Shawn%2C%20I%20found%20your%20website%20and%20would%20like%20to%20talk%20about%20my%20business.">WhatsApp me <svg class="ext" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <a class="pill wide" href="tel:+919656996744">Call +91 96569 96744</a>
+      <a class="pill" href="mailto:shawnachirappuram@gmail.com?subject=Free%2030-minute%20consultation">Email me</a>
       <a class="pill" href="https://www.linkedin.com/in/shawnanish">LinkedIn <svg class="ext" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <a class="pill" href="https://github.com/Shawn2099">GitHub <svg class="ext" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
       <a class="pill" href="https://www.instagram.com/clueless.engineer">Instagram <svg class="ext" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
     </div>
     <div class="fine">
-      <span>© <span id="yr">2026</span> Shawn A Chirappuram</span>
+      <span>© <span id="yr">2026</span> Shawn A Chirappuram (Shawn Anish Chirappuram) · Co-founder, <a href="services.html">Innovizta Technologies</a> · @clueless.engineer</span>
       <a href="./">Back to home</a>
     </div>
   </div>

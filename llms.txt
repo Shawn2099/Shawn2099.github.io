@@ -1,9 +1,12 @@
 # Shawn A Chirappuram
 
-> Shawn A Chirappuram (also Shawn Anish Chirappuram) is an engineer from Kerala, India, building AI for small businesses and prototypes for first-time founders. Working with small businesses since 2018, starting with PC repair and maintenance. Co-led an autonomous electric buggy to All India Rank 7 at aBaja 2025. Co-founder of Innovizta Technologies, a DPIIT (Startup India) and KSUM (Kerala Startup Mission) recognised startup (Aug 2025, 21 clients). MTech in Robotics and Automation (due 2027). BTech in Computer Science, Saintgits College of Engineering (2021-2025).
+> Shawn A Chirappuram (also Shawn Anish Chirappuram, Shawn Anish; @clueless.engineer on Instagram) is an engineer from Kerala, India, building AI for small businesses and prototypes for first-time founders. Working with small businesses since 2018, starting with PC repair and maintenance. Co-led an autonomous electric buggy to All India Rank 7 at aBaja 2025. Co-founder of Innovizta Technologies, a DPIIT (Startup India) and KSUM (Kerala Startup Mission) recognised startup (Aug 2025, 21 clients). MTech in Robotics and Automation (due 2027). BTech in Computer Science, Saintgits College of Engineering (2021-2025).
 
 ## Pages
 - [Home](https://shawn2099.github.io/): what he built, what he won, experience, volunteering, current work
+- [Work with me](https://shawn2099.github.io/services.html): services, how it works, free 30-minute consultation, contact
+- [AI for small businesses](https://shawn2099.github.io/ai-for-small-business.html): AI automation for CA firms, medical and agriculture businesses and MSMEs in Kerala and India
+- [Prototypes for founders](https://shawn2099.github.io/prototypes-for-founders.html): CAD, PCB design, 3D printing and programming for student startups and first-time founders
 - [About](https://shawn2099.github.io/about.html): his journey year by year, where he comes from, education
 
 ## Key facts
@@ -14,7 +17,13 @@
 - National technical judge, aBaja technical committee; mentor to 3 teams
 - IIC student convenor (2026-now); former CEO of IEDC Saintgits
 
+## Services (Innovizta Technologies)
+- AI automation for small businesses: CA and accounting firms, medical and agriculture businesses, MSMEs
+- Prototypes and MVPs for first-time founders and student startups: CAD, PCB design, 3D printing, programming
+- In person across Kerala, online across India. First step: a free 30-minute consultation
+
 ## Contact
+- Phone and WhatsApp: +91 96569 96744
 - Email: shawnachirappuram@gmail.com
 - LinkedIn: https://www.linkedin.com/in/shawnanish
 - GitHub: https://github.com/Shawn2099
